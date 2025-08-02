@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Background Images Gallery</title>
+  <style>
+    
+    h1 {
+      font-size: 50px;
+      margin-top: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+     
+    }
+
+    button:hover {
+      border: 2px solid red;
+      
+    }
+
+    .gallery {
+      display: flex;
+      
+    }
+
+    .gallery img {
+      width: 400px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 10px;
+      
+    }
+
+    .gallery img:hover {
+      border: 3px solid white;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="location.href='image.html'">Go to Car</button>
+  <button onclick="location.href='nature.html'">Go to Nature</button>
+
+  <h1>This Web is Made by Ujjawal</h1>
+  <p>The purpose of this site is to provide you with <u>suitable background images</u>.</p>
+
+  <div class="gallery">
+    <a href="image.html">
+      <img src="pexels-alex-amorales-321095-909907.jpg" alt="Car 1">
+    </a>
+    <a href="image.html">
+      <img src="pexels-anton-imbro-966007-1975106.jpg" alt="Car 2">
+    </a>
+    <a href="nature.html">
+      <img src="pexels-pixabay-235986.jpg" alt="Nature 1">
+    </a>
+    <a href="nature.html">
+      <img src="pexels-todd-trapani-488382-1420440.jpg" alt="Nature 2">
+    </a>
+  </div>
+
+</body>
+</html>
